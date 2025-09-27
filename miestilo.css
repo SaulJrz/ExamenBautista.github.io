@@ -1,0 +1,64 @@
+/* establece estilo a la cabecera */
+header{
+    background-color: rgb(116, 189, 211); /* color de fondo de la cabecera */
+    padding: 1%; /* espacio interno */
+    text-align: center; /* alineacion del texto */
+    border-top: 10px solid  rgb(230, 169, 79); /* color y ancho del borde superior */
+    border-bottom: 10px solid rgb(230, 169, 79); /* color y ancho del borde inferior */
+    color: black; /* color del texto */
+}
+/* establece estilo de la imagen */
+.imagen-inline{
+    width: 105px; /* ancho de la imagen */
+    height: auto; /* alto de la imagen que se adapta a lo ancho */
+    float: right; /* ubicacion de la imagen */
+    display:inline; /* se muestra en la misma linea de texto */
+    margin-right: 10px; /*margenes dentro de la cabecera */
+    margin-top: 5px;} /* margen dentro de la cabecera */
+
+
+/* Estilo para la barra de navegacion */
+.navbar ul{
+    background-color: rgb(228, 226, 199); /* color de fondo */
+    list-style: none; /* elimina los marcadores * de lista */
+    display: flex; /* crea una barra o contenedor que permite a sus */
+    justify-content: center; /* los botones se distibuyen de manera */
+    padding: 8px 50px; /* espacio interno */
+    margin: 0; /* margen entre la barra nav y header */
+}
+/* estable estilo para los botonos */
+.btn-nav {
+    background-color: rgb(142, 214, 202); /* color de fondo del boton */
+    border-radius: 8px; /* borde de los botones */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* sombra */
+    color: black; /* es el color del texto */
+    border: 1px solid black; /* elimina el borde que estaba predeterminado en los botones */
+    padding: 10px 30px; /*es el espacio interno entre los botones*/
+    margin: 30px; /* margen entre la barra nav y header */
+    font-size: 14px; /*tamaño de la fuente */
+    cursor: pointer; /* cambia el cursor a una mano cuando pasa por encima del boton*/
+}
+
+/* Estilo para cuando se pasa el cursor sobre los botones */
+.btn-nav:hover{
+    background-color:  rgb(97, 199, 182); /* cambia el color de fondo */
+}
+
+.contenedor{
+    display: flex;
+    width: 100vw;}
+
+.articulo{
+    background-color: rgb(255, 140, 86);
+    flex: 3;
+    padding:20px;}
+
+.pie{
+    background-color:rgb(134, 179, 221);}
+
+.propaganda{
+    background-color: rgb(235, 119, 119);
+    flex: 1;
+    padding:20px;}
+    body{margin:0;}
+
